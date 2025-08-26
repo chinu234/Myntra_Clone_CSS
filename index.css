@@ -1,0 +1,273 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  box-sizing: border-box;
+}
+header {
+  display: flex;
+  height: 80px;
+  background-color: white;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #F5F5F6;
+}
+.myntra_logo{
+    height: 45px;
+}
+.logo_container{
+    margin-left: 4%;
+}
+.navbar{
+    display: flex;
+    min-width: 500px;
+    justify-content: space-between;
+
+}
+.navbar a{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: #282c3f;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 31px 0px;
+    border-bottom: 2px solid #F5F5F6;
+}
+.navbar a:hover{
+    border-bottom: 2px solid #f54e77;
+    
+}
+.navbar a sup{
+    color: #ff3f6c;
+    font-size: 10px;
+    vertical-align: top;
+    margin-left: 5px;
+}
+.search_bar{
+    height: 40px;
+    min-width: 270px;
+    width: 30%;
+    display: flex;
+    align-items: center;
+
+}
+.search_icon{
+    height: 20px;
+    background-color: #f5f5f6;
+    padding: 10px;
+    box-sizing: content-box;
+    color: #282c3f;
+    font-weight: 300;
+    border-radius: 4px 0 0 4px;
+    
+}
+.search_input{
+    color: #696e79;
+    background-color: #f5f5f6;
+    height: 40px;
+    flex-grow: 1;
+    border: 0;
+    border-radius: 0px 4px 4px 0px;
+}
+.search_input:focus{
+    background-color: white;
+    border: none;
+    outline: none;
+}
+.action_bar{
+    margin-right: 4%;
+    display: flex;
+    min-width: 200px;
+    justify-content: space-between;
+}
+.action_container{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+
+/* Main section */
+.banner_container{
+    margin: 40px 0px;
+}
+.banner_image{
+    width: 100%;
+}
+.category_heading{
+    text-transform: uppercase;
+    color: #3e4152;
+    letter-spacing: .15em;
+    font-size: 1.8em;
+    margin: 50px 0 10px 30px;
+    max-height: 5em;
+    font-weight: 700;
+}
+.category_items{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.sale_item{
+    width: 250px;
+
+
+}
+/* footer*/
+.footer_container{
+    padding: 30px 0px 40px 0px;
+    background-color: #FAFBFC;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.footer_column{
+    display: flex;
+    flex-direction: column;
+}
+.footer_column h3{
+    color: #282c3f;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+.footer_column a{
+    color: #696b79;
+    font-size: 15px;
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+.copyright{
+    color: #94969f;
+    text-align: end;
+    padding: 15px;
+}
+/* Laptops and desktops(1025px to 1281px)*/
+@media screen and (max-width: 1281px) {
+  .navbar {
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .search_bar {
+    max-width: 400px;
+  }
+  .action_bar {
+    min-width: auto;
+    gap: 10px;
+    margin-left: 15px;
+  }
+
+  .category_heading {
+    font-size: 1.5em;
+    margin-left: 15px;
+  }
+
+  .sale_item {
+    width: 200px;
+  }
+
+  .footer_container {
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+}
+
+/* Tablet screens (768px to 1024px) */
+@media screen and (max-width: 1024px) {
+  .navbar {
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .search_bar {
+    width: 40%;
+    min-width: 200px;
+  }
+
+  .action_bar {
+    min-width: auto;
+    gap: 10px;
+  }
+
+  .category_heading {
+    font-size: 1.5em;
+    margin-left: 15px;
+  }
+
+  .sale_item {
+    width: 200px;
+  }
+
+  .footer_container {
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+}
+
+
+/* Mobile screens (<768px) */
+@media screen and (max-width: 768px) {
+  header {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+    gap: 15px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 10px;
+  }
+
+  .search_bar {
+    width: 90%;
+  }
+
+  .action_bar {
+    flex-direction: row;
+    width: 100%;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .banner_container {
+    margin: 20px 0;
+  }
+
+  .category_heading {
+    font-size: 1.2em;
+    margin: 30px 0 10px 15px;
+  }
+
+  .sale_item {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .footer_container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .copyright {
+    text-align: center;
+  }
+}
+@media screen and (max-width: 500px) {
+    html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+}
+
+
+
